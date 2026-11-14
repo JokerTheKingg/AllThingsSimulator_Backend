@@ -1,6 +1,7 @@
-"""Кореневі маршрути API.
+"""Кореневі маршрути API."""
 
-На цьому кроці маршрутів ще немає — ендпоінти додаються наступними комітами.
-"""
+from django.urls import include, path
 
-urlpatterns = []
+urlpatterns = [
+    path("api/", include("apps.tools.urls")),
+]
