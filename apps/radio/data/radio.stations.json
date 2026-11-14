@@ -1,0 +1,14 @@
+[
+  {"id":"fip","name":"FIP","country":"Франція","genre":"Еклектика","streamUrl":"https://icecast.radiofrance.fr/fip-midfi.mp3"},
+  {"id":"fip-jazz","name":"FIP Jazz","country":"Франція","genre":"Джаз","streamUrl":"https://icecast.radiofrance.fr/fipjazz-midfi.mp3"},
+  {"id":"fip-groove","name":"FIP Groove","country":"Франція","genre":"Соул","streamUrl":"https://icecast.radiofrance.fr/fipgroove-midfi.mp3"},
+  {"id":"fip-rock","name":"FIP Rock","country":"Франція","genre":"Рок","streamUrl":"https://icecast.radiofrance.fr/fiprock-midfi.mp3"},
+  {"id":"fip-electro","name":"FIP Electro","country":"Франція","genre":"Електроніка","streamUrl":"https://icecast.radiofrance.fr/fipelectro-midfi.mp3"},
+  {"id":"rp-main","name":"Radio Paradise","country":"США","genre":"Еклектика","streamUrl":"https://stream.radioparadise.com/mp3-192"},
+  {"id":"rp-mellow","name":"Radio Paradise Mellow Mix","country":"США","genre":"Чілаут","streamUrl":"https://stream.radioparadise.com/mellow-192"},
+  {"id":"kexp","name":"KEXP","country":"США","genre":"Інді","streamUrl":"https://kexp-mp3-128.streamguys1.com/kexp128.mp3"},
+  {"id":"nts","name":"NTS Radio","country":"Велика Британія","genre":"Еклектика","streamUrl":"https://stream-relay-geo.ntslive.net/stream"},
+  {"id":"france-musique","name":"France Musique","country":"Франція","genre":"Класика","streamUrl":"https://icecast.radiofrance.fr/francemusique-midfi.mp3"},
+  {"id":"swiss-jazz","name":"Radio Swiss Jazz","country":"Швейцарія","genre":"Джаз","streamUrl":"https://stream.srg-ssr.ch/m/rsj/mp3_128"},
+  {"id":"swiss-classic","name":"Radio Swiss Classic","country":"Швейцарія","genre":"Класика","streamUrl":"https://stream.srg-ssr.ch/m/rsc_de/mp3_128"}
+]
