@@ -1,0 +1,10 @@
+[
+  {"slug":"geiger","name":"Лічильник Гейгера","category":"Симулятори","description":"Детектор радіації для світу без жодної радіації. Клацає голосніше там, де небезпечніше.","meta":"18 CPM","accent":"green","icon":"radar","status":"ready","sort_order":10},
+  {"slug":"ruler","name":"Піксельна лінійка","category":"Щоденні інструменти","description":"Вимірюй усе на екрані в пікселях, пунктах або з чистої цікавості.","meta":"0—1000 ПКС","accent":"blue","icon":"ruler","status":"ready","sort_order":20},
+  {"slug":"barometer","name":"Настільний барометр","category":"Симулятори","description":"Спостерігай, як уявні атмосферні фронти рухаються браузером.","meta":"1013 hPa","accent":"blue","icon":"gauge","status":"ready","sort_order":30},
+  {"slug":"thermo","name":"Термометр","category":"Симулятори","description":"Рухайся від арктичного холоду до тривожної лабораторної спеки.","meta":"22.0 °C","accent":"red","icon":"thermometer","status":"ready","sort_order":40},
+  {"slug":"compass","name":"Компас","category":"Щоденні інструменти","description":"Тримай курс на північ, яка існує лише на цьому екрані.","meta":"0—359°","accent":"blue","icon":"compass","status":"ready","sort_order":50},
+  {"slug":"radio","name":"Радіо","category":"Випадкове","description":"Справжній приймач для справжніх потоків: лови ефір, поки не зник сигнал.","meta":"88.7 FM","accent":"green","icon":"radio","status":"ready","sort_order":60},
+  {"slug":"coin","name":"Монетка Делюкс","category":"Випадкове","description":"Приймай важливі рішення з абсолютно зайвим кінематографічним напруженням.","meta":"50 / 50","accent":"yellow","icon":"coin","status":"ready","sort_order":70},
+  {"slug":"oscilloscope","name":"Осцилограф","category":"Експерименти","description":"Малює сигнал, якого ніколи не було: форма, частота й масштаб — усе в твоїх руках.","meta":"CH1 · SIM","accent":"green","icon":"oscilloscope","status":"ready","sort_order":80}
+]
