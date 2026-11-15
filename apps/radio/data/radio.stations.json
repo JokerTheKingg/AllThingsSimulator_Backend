@@ -12,6 +12,7 @@
   {"id":"swiss-jazz","name":"Radio Swiss Jazz","country":"Швейцарія","genre":"Джаз","streamUrl":"https://stream.srg-ssr.ch/m/rsj/mp3_128"},
   {"id":"swiss-classic","name":"Radio Swiss Classic","country":"Швейцарія","genre":"Класика","streamUrl":"https://stream.srg-ssr.ch/m/rsc_de/mp3_128"},
   {"id":"syaivo","name":"Радіо Сяйво (Коломия)","country":"Україна","genre":"Поп","streamUrl":"https://stream.ntktv.ua/syaivo.aac"},
-  {"id":"rai-kolomyia","name":"РАІ (Коломия 107.6 FM)","country":"Україна","genre":"Еклектика","streamUrl":"https://radio.rai.ua:9000/rai"},
-  {"id":"rai-verkhovyna","name":"РАІ (Верховина 106.3 FM)","country":"Україна","genre":"Еклектика","streamUrl":"https://radio.rai.ua:9000/rai"}
+  {"id":"hit-fm","name":"Hit FM","country":"Україна","genre":"Поп","streamUrl":"https://online.hitfm.ua/HitFM"},
+  {"id":"radio-roks","name":"Radio ROKS","country":"Україна","genre":"Рок","streamUrl":"https://online.radioroks.ua/RadioROKS"},
+  {"id":"kiss-fm","name":"Kiss FM","country":"Україна","genre":"Танцювальна","streamUrl":"https://online.kissfm.ua/KissFM"}
 ]
