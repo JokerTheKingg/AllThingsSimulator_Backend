@@ -42,7 +42,7 @@ python manage.py runserver 4000
 curl http://localhost:4000/api/tools            # голий масив із 8 інструментів
 curl http://localhost:4000/api/tools/thermo     # один об'єкт
 curl http://localhost:4000/api/tools/nope       # 404
-curl http://localhost:4000/api/radio/stations   # голий масив із 12 станцій
+curl http://localhost:4000/api/radio/stations   # голий масив із 15 станцій
 curl http://localhost:4000/api/health           # {"ok": true}
 ```
 
@@ -174,7 +174,7 @@ apps/
     serializers.py     camelCase-контракт
     views.py           GET /api/radio/stations
     urls.py
-    data/radio.stations.json   12 станцій
+    data/radio.stations.json   15 станцій
     tests/
 requirements.txt / requirements-dev.txt
 render.yaml            Blueprint для Render
@@ -200,7 +200,7 @@ views.py         HTTP: query-параметри, статус, серіаліз�
 | Файл | Що всередині |
 |---|---|
 | `apps/tools/data/tools.json` | 8 інструментів, поле `sort_order` визначає порядок |
-| `apps/radio/data/radio.stations.json` | 12 станцій, ключ `streamUrl` |
+| `apps/radio/data/radio.stations.json` | 15 станцій, ключ `streamUrl` |
 
 Обидва файли — джерело правди на бекенді:
 
@@ -237,7 +237,7 @@ python manage.py validate_catalog --verbose  # кожен запис
 ## Тести та лінт
 
 ```bash
-.venv\Scripts\python manage.py test      # 70 тестів
+.venv\Scripts\python manage.py test      # 72 тести
 .venv\Scripts\ruff check .
 .venv\Scripts\ruff format --check .
 ```
@@ -247,7 +247,7 @@ python manage.py validate_catalog --verbose  # кожен запис
 - голий масив із 8 інструментів, рівно 8 полів без внутрішніх,
   порядок slug-ів, закриті енуми, 404 на невідомий slug, відсутність 301;
 - фільтри `category`/`status`/`q`, 400 на одруківку в енумі;
-- 12 радіостанцій, camelCase `streamUrl`, `search`/`genre`, порожній масив
+- 15 радіостанцій, camelCase `streamUrl`, `search`/`genre`, порожній масив
   на невідомий жанр;
 - health, корінь API, OpenAPI і Swagger UI;
 - CORS (дозволений origin / preflight / чужий origin) для всіх ендпоінтів;

@@ -10,17 +10,17 @@ class RadioStationListTests(SimpleTestCase):
         self.response = self.client.get("/api/radio/stations")
         self.data = self.response.json()
 
-    def test_returns_bare_array_of_twelve_stations(self):
+    def test_returns_bare_array_of_fifteen_stations(self):
         self.assertEqual(self.response.status_code, 200)
         self.assertTrue(self.response["Content-Type"].startswith("application/json"))
         self.assertIsInstance(self.data, list, "Фронт чекає голий масив")
-        self.assertEqual(len(self.data), 12)
+        self.assertEqual(len(self.data), 15)
 
     def test_trailing_slash_does_not_redirect(self):
         response = self.client.get("/api/radio/stations/")
         self.assertEqual(response.status_code, 200)
         self.assertIsNone(response.get("Location"))
-        self.assertEqual(len(response.json()), 12)
+        self.assertEqual(len(response.json()), 15)
 
     def test_contract_fields_are_camel_case(self):
         for station in self.data:
@@ -79,9 +79,20 @@ class RadioStationFilterTests(SimpleTestCase):
         ).json()
         self.assertEqual([station["id"] for station in data], ["swiss-classic"])
 
+    def test_search_by_city(self):
+        kolomyia = self.client.get("/api/radio/stations", {"search": "Коломи"}).json()
+        self.assertEqual({station["id"] for station in kolomyia}, {"syaivo", "rai-kolomyia"})
+        verkhovyna = self.client.get("/api/radio/stations", {"search": "Верховина"}).json()
+        self.assertEqual([station["id"] for station in verkhovyna], ["rai-verkhovyna"])
+
+    def test_ukrainian_stations_are_in_catalog(self):
+        data = self.client.get("/api/radio/stations", {"search": "Україна"}).json()
+        self.assertEqual(len(data), 3)
+        self.assertTrue(all(station["country"] == "Україна" for station in data))
+
     def test_blank_filters_are_ignored(self):
         data = self.client.get("/api/radio/stations", {"search": "", "genre": ""}).json()
-        self.assertEqual(len(data), 12)
+        self.assertEqual(len(data), 15)
 
     def test_radio_endpoint_is_listed_in_api_root(self):
         root = self.client.get("/").json()

@@ -161,7 +161,7 @@ views.py         HTTP: розбір query-параметрів, статус, с
 ## Дані й тести
 
 - Єдині джерела даних: `apps/tools/data/tools.json` (8 записів) і
-  `apps/radio/data/radio.stations.json` (12 станцій).
+  `apps/radio/data/radio.stations.json` (15 станцій).
 - `python manage.py validate_catalog` перевіряє обидва файли; `--verbose`
   друкує кожен запис. Ця команда — обов'язковий крок білда на Render.
 - Валідація відбувається і в рантаймі: битий JSON дає `ImproperlyConfigured`
@@ -169,12 +169,12 @@ views.py         HTTP: розбір query-параметрів, статус, с
 - Перед комітом:
 
 ```bash
-.venv\Scripts\python manage.py test      # 70 тестів
+.venv\Scripts\python manage.py test      # 72 тести
 .venv\Scripts\ruff check .
 .venv\Scripts\ruff format --check .
 .venv\Scripts\python manage.py validate_catalog
 curl http://localhost:4000/api/tools           # оком: масив, 8 елементів
-curl http://localhost:4000/api/radio/stations  # оком: масив, 12 елементів
+curl http://localhost:4000/api/radio/stations  # оком: масив, 15 елементів
 ```
 
 - Усі тести — `SimpleTestCase`: `TestCase` вимагав би БД, якої немає.

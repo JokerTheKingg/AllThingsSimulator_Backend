@@ -30,7 +30,7 @@ class RadioDataTests(SimpleTestCase):
         self.assertEqual(stations[0].stream_url, VALID_STATION["streamUrl"])
 
     def test_shipped_catalog_is_valid(self):
-        self.assertEqual(len(load_radio_stations()), 12)
+        self.assertEqual(len(load_radio_stations()), 15)
 
     def test_missing_field_is_rejected(self):
         broken = dict(VALID_STATION)
